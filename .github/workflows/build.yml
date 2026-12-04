@@ -16,7 +16,10 @@ jobs:
         with:
           gradle-version: '8.4'
       - name: Build Debug APK
-        run: gradle assembleDebug --console=plain 2>&1 | grep -iE "error:|FAILED|What went wrong|Caused by" -A 5
+        shell: bash
+        run: |
+          set -o pipefail
+          gradle assembleDebug --console=plain 2>&1 | grep -iE "error:|FAILED|What went wrong|Caused by|BUILD SUCCESSFUL" -A 5
       - uses: actions/upload-artifact@v4
         with:
           name: hp-m1132-plugin
