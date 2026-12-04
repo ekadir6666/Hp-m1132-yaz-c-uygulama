@@ -7,7 +7,9 @@ import android.graphics.pdf.PdfRenderer
 import android.hardware.usb.*
 import android.os.Build
 import android.print.*
-import android.printservice.*
+import android.printservice.PrintJob
+import android.printservice.PrintService
+import android.printservice.PrinterDiscoverySession
 import java.io.*
 
 class M1132PrintService : PrintService() {
