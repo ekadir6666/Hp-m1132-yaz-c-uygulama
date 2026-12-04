@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- HP LaserJet Pro M1132 MFP (Vendor: 0x03f0 = 1008, Product: 0x042a = 1066) -->
+    <usb-device vendor-id="1008" product-id="1066" />
+</resources>

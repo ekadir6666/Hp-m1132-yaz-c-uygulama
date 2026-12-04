@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.22.1)
+project("m1132driver")
+add_library(m1132driver SHARED native-lib.cpp jbig.c jbig_ar.c foo2xqx.c)
+target_compile_definitions(m1132driver PRIVATE -Dmain=foo2xqx_main)
+find_library(log-lib log)
+target_link_libraries(m1132driver ${log-lib})
